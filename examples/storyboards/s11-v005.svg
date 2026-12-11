@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="194" font-family="sans-serif" font-size="12">
+<text x="12" y="16" font-weight="bold">Try to clear the fast board with zero mistakes</text>
+<rect x="12" y="32" width="220" height="150" fill="#f2f4f7" stroke="#667085"/>
+<text x="20" y="50" fill="#344054">Scene 1 (2s)</text>
+<text x="20" y="72">Try to clear the fast board</text>
+<text x="20" y="88">with zero mistakes</text>
+<rect x="244" y="32" width="220" height="150" fill="#f2f4f7" stroke="#667085"/>
+<text x="252" y="50" fill="#344054">Scene 2 (8s)</text>
+<text x="252" y="72">Show the first move and the</text>
+<text x="252" y="88">board changing</text>
+<rect x="476" y="32" width="220" height="150" fill="#f2f4f7" stroke="#667085"/>
+<text x="484" y="50" fill="#344054">Scene 3 (6s)</text>
+<text x="484" y="72">End card with the store</text>
+<text x="484" y="88">badge</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "briefs": 300,
+  "noise": 0.25,
+  "backend": "mock",
+  "synthetic": true,
+  "max_rounds_1": {
+    "fill_rate": 0.21,
+    "keep_rate": 0.7464,
+    "rejections_by_rule": {
+      "near_duplicate": 96,
+      "playable_valid": 93,
+      "duration": 78,
+      "cta_present": 77,
+      "hook_length": 72,
+      "banned_claims": 67
+    }
+  },
+  "max_rounds_3": {
+    "fill_rate": 0.9,
+    "keep_rate": 0.7427,
+    "rejections_by_rule": {
+      "near_duplicate": 137,
+      "playable_valid": 116,
+      "banned_claims": 100,
+      "duration": 99,
+      "hook_length": 98,
+      "cta_present": 98
+    }
+  }
+}
