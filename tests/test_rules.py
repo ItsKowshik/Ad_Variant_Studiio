@@ -1,7 +1,7 @@
 import pytest
 
 from adstudio.models import Brief, Scene, Variant
-from adstudio.rules import check, DEFAULT_RULES
+from adstudio.rules import DEFAULT_RULES, check
 
 BRIEF = Brief(game="Block Rush", platform="tiktok")
 

@@ -29,7 +29,7 @@ class Brief:
     audience: str = "casual players"
     n_variants: int = 5
 
-    def validate(self) -> "Brief":
+    def validate(self) -> Brief:
         if not self.game.strip():
             raise BriefError("game name is empty")
         if self.platform not in PLATFORMS:

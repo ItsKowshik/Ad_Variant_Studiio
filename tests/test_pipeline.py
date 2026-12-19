@@ -34,7 +34,7 @@ def test_noisy_backend_gets_refilled_in_later_rounds():
     assert res.rejected, "noise should plant flaws that the rules reject"
     assert res.rounds > 1
     assert len(res.kept) <= BRIEF.n_variants
-    assert all(not v.id == "" for v in res.kept)
+    assert all(v.id != "" for v in res.kept)
     assert len({v.id for v in res.kept}) == len(res.kept)
 
 

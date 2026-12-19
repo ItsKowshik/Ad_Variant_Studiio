@@ -7,7 +7,7 @@ Rejection or None. The banned-claim list is an example policy, meant to be edite
 from __future__ import annotations
 
 import re
-from typing import Callable
+from collections.abc import Callable
 
 from .models import MIN_SECONDS, PLATFORMS, Brief, Rejection, Variant
 

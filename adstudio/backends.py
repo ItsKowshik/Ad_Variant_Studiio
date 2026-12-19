@@ -17,8 +17,9 @@ import random
 import re
 import urllib.error
 import urllib.request
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable, Protocol
+from typing import Protocol
 from xml.sax.saxutils import escape
 
 from .models import PLATFORMS, Brief, Scene, Variant

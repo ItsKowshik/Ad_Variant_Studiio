@@ -13,5 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements-dev.txt
+      - run: pip install ruff
+      - run: ruff check .
       - run: python -m pytest -q
       - run: python -m adstudio evaluate --briefs 100 --out /tmp/eval.json
